@@ -5,6 +5,11 @@ TagManager:
   serializedVersion: 3
   tags:
   - PhysicsObject
+  - platform1
+  - platform2
+  - platform3
+  - platfrom4
+  - platform5
   layers:
   - Default
   - TransparentFX
