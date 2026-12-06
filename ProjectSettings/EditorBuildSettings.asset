@@ -15,29 +15,62 @@ EditorBuildSettings:
     path: Assets/Scenes/UiScenes/Cutscenes/Cutscene1.unity
     guid: 989ccc9b85cfc474187a1034da6f8baf
   - enabled: 1
-    path: Assets/Scenes/previllage.unity
+    path: Assets/Scenes/UiScenes/Cutscenes/evilCutscene1.unity
+    guid: 46a8a292801d5e349981cdb35cc92100
+  - enabled: 1
+    path: Assets/Scenes/Goodpath/previllage.unity
     guid: abf619ff12c404b4c93e1a35771545aa
   - enabled: 1
-    path: Assets/Scenes/House1.unity
+    path: Assets/Scenes/Goodpath/House1.unity
     guid: 54bd244e945f76b429acdba26cf2bda9
   - enabled: 1
-    path: Assets/Scenes/village challenges.unity
+    path: Assets/Scenes/Goodpath/village challenges.unity
     guid: 2d3e68b2c19cd864da5e20a5a1e4b835
   - enabled: 1
-    path: Assets/Scenes/flower shop.unity
+    path: Assets/Scenes/Goodpath/flower shop.unity
     guid: be1cac1e42b00ef4aa0a571a2916e899
   - enabled: 1
-    path: Assets/Scenes/aftervillage.unity
+    path: Assets/Scenes/Goodpath/aftervillage.unity
     guid: 0d151dda138f95e408787c5db6bb2e1f
   - enabled: 1
-    path: Assets/Scenes/tavern.unity
+    path: Assets/Scenes/Goodpath/tavern.unity
     guid: 3a3ba0812c60315469d70406c29a4fc3
   - enabled: 1
-    path: Assets/Scenes/finalvillage.unity
+    path: Assets/Scenes/Goodpath/finalvillage.unity
     guid: c302300f4a1aba34fb9963e5c5bdcd52
   - enabled: 1
-    path: Assets/Scenes/Castle.unity
+    path: Assets/Scenes/Goodpath/Castle.unity
     guid: 4a20c97ad18f0264e852511b088c2b4b
+  - enabled: 1
+    path: Assets/Scenes/evilaftervillage.unity
+    guid: 2ac9b2dcdae1c1f4184b848e1367727f
+  - enabled: 1
+    path: Assets/Scenes/evilCastle.unity
+    guid: 022645ebfa5782d4aa56985350b311ee
+  - enabled: 1
+    path: Assets/Scenes/evilflowershop.unity
+    guid: 741832e34fb754a4289ee8937c5f4830
+  - enabled: 1
+    path: Assets/Scenes/evilvillage.unity
+    guid: 96d4da26851317249bf8048cd990855e
+  - enabled: 1
+    path: Assets/Scenes/eviltavern.unity
+    guid: bd795192fde313c4e9c86925e0009899
+  - enabled: 1
+    path: Assets/Scenes/evilprevillage.unity
+    guid: c882164538f72a747930d438dc5cee01
+  - enabled: 1
+    path: Assets/Scenes/evilhouse.unity
+    guid: f646440407374ae4eae8064b38891d36
+  - enabled: 1
+    path: Assets/Scenes/evilfinalvillage.unity
+    guid: 9d10323bcd66f0344873df966d5e4f33
+  - enabled: 1
+    path: Assets/Scenes/UiScenes/Cutscenes/Cutscene2.unity
+    guid: 687697481e1fb449cb1bbb4567b50f4f
+  - enabled: 1
+    path: Assets/Scenes/UiScenes/Cutscenes/Cutscene3.unity
+    guid: af41d6c01f8f54582a41cb209e2f70c1
   - enabled: 1
     path: Assets/Scenes/UiScenes/WinScreen.unity
     guid: ca24066a358f64121aa08929e28f3586
